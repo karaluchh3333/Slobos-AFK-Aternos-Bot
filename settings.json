@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "KangurGG.aternos.me:60648",
+    "port": 60648,
     "version": "",
     "try-creative": false
   },
